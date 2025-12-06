@@ -1,0 +1,27 @@
+```python
+import random
+
+def generate_random_numbers(n):
+    numbers = []
+    for i in range(n):
+        numbers.append(random.randint(1, 100))
+    return numbers
+
+random_numbers = generate_random_numbers(10)
+print(random_numbers)
+
+total = sum(random_numbers)
+print(total)
+
+max_num = max(random_numbers)
+print(max_num)
+
+min_num = min(random_numbers)
+print(min_num)
+
+average = total / len(random_numbers)
+print(average)
+
+sorted_numbers = sorted(random_numbers)
+print(sorted_numbers)
+```
